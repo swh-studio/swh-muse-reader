@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWH Muse Reader — Read your own Pinterest boards and Pins</title>
+<style>body{font-family:-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;max-width:680px;margin:48px auto;padding:0 20px;color:#222;line-height:1.6}h1{font-size:28px}h2{font-size:19px;margin-top:32px}a{color:#c00}ul{padding-left:20px}li{margin:6px 0}.note{color:#555;font-size:14px}</style>
+</head>
+<body>
+<h1>SWH Muse Reader</h1>
+<p><strong>A personal, read-only companion for your own Pinterest account.</strong></p>
+
+<h2>What it does</h2>
+<p>SWH Muse Reader connects to the official Pinterest API (v5) and helps the Pinterest account owner review their own saved content and understand their own style. It is built for one person: the owner of the Pinterest account.</p>
+<ul>
+<li><strong>Browse your own boards</strong> — see every board you created, with its Pins.</li>
+<li><strong>Review your own Pins</strong> — revisit what you saved, with titles, descriptions and links.</li>
+<li><strong>See your own account analytics</strong> — impressions, saves and clicks on your own content, so you can see what resonates.</li>
+<li><strong>Understand your own style</strong> — the owner is a designer who uses these reviews to study the visual themes in their own collection.</li>
+</ul>
+
+<h2>How it works</h2>
+<p>The owner signs in with Pinterest using the standard OAuth 2.0 authorization code flow and grants read-only access. The app requests only these scopes:</p>
+<ul>
+<li><code>user_accounts:read</code> — read the owner's own profile information.</li>
+<li><code>boards:read</code> — read the owner's own boards.</li>
+<li><code>pins:read</code> — read the owner's own Pins.</li>
+</ul>
+<p>Access tokens are held only by the owner's own assistant connection. The owner can revoke access at any time from their Pinterest settings, and the app will immediately lose access.</p>
+
+<h2>What it does not do</h2>
+<ul>
+<li>It does not publish Pins, create boards, or edit anything on Pinterest.</li>
+<li>It does not run ads.</li>
+<li>It does not access any other person's boards, Pins or data.</li>
+<li>It does not collect, store, sell or share personal data with any third party.</li>
+<li>It does not track users.</li>
+</ul>
+
+<h2>Who makes it</h2>
+<p>SWH Muse Reader is made by SWH Studio, the owner of the Pinterest account it serves. It is a personal tool, not a service offered to the public.</p>
+
+<p><a href="swh-muse-reader-privacy.html">Privacy Policy</a></p>
+<p class="note">Contact: SWH Studio — 3091993853@qq.com</p>
+</body>
+</html>
